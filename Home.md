@@ -36,11 +36,11 @@ Open a command prompt in Windows -- this can be done by searching for "Command" 
 
 Navigate to your Vagrant project folder using DOS commands. e.g.: 
 
-cd C:/vagrant/myproject/
+**cd C:/vagrant/myproject/**
 
 Test to see that Vagrant is installed correctly by typing: 
 
-"vagrant --version"
+**vagrant --version**
 
 which should respond with a version number like "Vagrant 1.9.4".
 
@@ -54,17 +54,17 @@ We want to clone our DGL project from github, and switch ourselves to the "Devel
 
 Enter the following commands, in order (replace your name and email):
 
-git config --global user.name "Your Name"
+**git config --global user.name "Your Name"**
 
-git config --global user.email "you@example.com"
+**git config --global user.email "you@example.com"**
 
-git clone https://github.com/DigitalGamingLeague/DGL.git dgl
+**git clone https://github.com/DigitalGamingLeague/DGL.git dgl**
 
-git checkout develop
+**git checkout develop**
 
 This will create a folder named "dgl", which will be our working directory. Let's navigate to that directory now:
 
-cd dgl
+**cd dgl**
 
 <h3>Initialize Meteor</h3>
 
@@ -72,8 +72,10 @@ Almost there! We just need to launch Meteor, and allow it to go through it's one
 
 Type the following into your command prompt, in order, while still connected to your VM via SSH (each command will take a while to complete, and some may give some errors, but hopefully nothing fatal):
 
-meteor update
-meteor npm update
-meteor
+**meteor update**
+
+**meteor npm update**
+
+**meteor**
 
 Your web server should now be running on port 3000. Try opening your browser and navigating to: 127.0.0.1:3000
