@@ -34,13 +34,19 @@ Create a new folder within your Vagrant installation folder, which will house yo
 
 Open a command prompt in Windows -- this can be done by searching for "Command" in Windows search bar, or by running cmd.exe from the run dialog. Make sure to run this as administrator, lest you run into problems with permissions.
 
-Navigate to your Vagrant project folder using DOS commands. e.g., "cd C:/vagrant/myproject/".
+Navigate to your Vagrant project folder using DOS commands. e.g.: 
 
-Test to see that Vagrant is installed correctly by typing: "vagrant --version", which should respond with a version number like "Vagrant 1.9.4".
+cd C:/vagrant/myproject/
 
-Enter the command: "vagrant up" to launch your VM. This will go through a download/setup process and automatically configure the linux virtual machine. It will take a few minutes, and it must download roughly a gigabyte of data.
+Test to see that Vagrant is installed correctly by typing: 
 
-Enter the command: "vagrant ssh" to connect to your new VM via SSH.
+"vagrant --version"
+
+which should respond with a version number like "Vagrant 1.9.4".
+
+Enter the command: "**vagrant up**" to launch your VM. This will go through a download/setup process and automatically configure the linux virtual machine. It will take a few minutes, and it must download roughly a gigabyte of data.
+
+Enter the command: "**vagrant ssh**" to connect to your new VM via SSH.
 
 <h3>Download project from GIT</h3>
 
@@ -49,8 +55,11 @@ We want to clone our DGL project from github, and switch ourselves to the "Devel
 Enter the following commands, in order (replace your name and email):
 
 git config --global user.name "Your Name"
+
 git config --global user.email "you@example.com"
+
 git clone https://github.com/DigitalGamingLeague/DGL.git dgl
+
 git checkout develop
 
 This will create a folder named "dgl", which will be our working directory. Let's navigate to that directory now:
