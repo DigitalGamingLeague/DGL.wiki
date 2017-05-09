@@ -60,11 +60,13 @@ Enter the following commands, in order (replace your name and email):
 
 **git clone https://github.com/DigitalGamingLeague/DGL.git dgl**
 
-**git checkout develop**
-
 This will create a folder named "dgl", which will be our working directory. Let's navigate to that directory now:
 
 **cd dgl**
+
+Let's change to the Git Branch that we want to work on, which is "develop".
+
+**git checkout develop**
 
 <h3>Initialize Meteor</h3>
 
